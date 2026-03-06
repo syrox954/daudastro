@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | AstroVision</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .contact-page { padding: 120px 5% 6rem; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 6rem; max-width: 1100px; margin: 0 auto; }
+    .contact-info h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem,4vw,3.5rem); font-weight: 300; margin-bottom: 1.5rem; }
+    .contact-info > p { color: var(--gray); line-height: 1.9; margin-bottom: 3rem; }
+    .contact-items { display: flex; flex-direction: column; gap: 2rem; }
+    .contact-item { display: flex; align-items: flex-start; gap: 1.2rem; }
+    .contact-item-icon { font-size: 1.4rem; margin-top: 0.1rem; }
+    .contact-item h4 { font-size: 0.85rem; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 0.3rem; color: var(--violet-light); }
+    .contact-item p { color: var(--gray); font-size: 0.9rem; line-height: 1.7; }
+
+    .contact-form { display: flex; flex-direction: column; gap: 1.2rem; }
+    .form-group { display: flex; flex-direction: column; gap: 0.5rem; }
+    .form-group label { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gray); }
+    .form-group input, .form-group textarea, .form-group select {
+      background: rgba(27,42,73,0.2);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: var(--white);
+      padding: 1rem 1.2rem;
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.3s;
+      -webkit-appearance: none;
+    }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+      border-color: var(--violet);
+    }
+    .form-group textarea { resize: vertical; min-height: 150px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+    .form-success { display: none; background: rgba(42,106,58,0.2); border: 1px solid rgba(42,106,58,0.5); padding: 1rem 1.5rem; color: #6DB87F; font-size: 0.9rem; }
+
+    @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; gap: 3rem; } .form-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">Astro<span>Vision</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="boutique.html">Boutique</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="about.html">À propos</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="boutique.html" class="nav-cta">Commander</a></li>
+    <li><span class="nav-cart">🛒<span class="cart-count">0</span></span></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<main class="contact-page">
+  <div class="contact-grid">
+    <div class="contact-info fade-in">
+      <span class="section-label">Nous contacter</span>
+      <h1>Comment pouvons-nous vous <em>aider ?</em></h1>
+      <p>Notre équipe d'experts est disponible pour répondre à toutes vos questions sur le Vespera II, les commandes, la livraison ou l'astronomie en général.</p>
+
+      <div class="contact-items">
+        <div class="contact-item">
+          <span class="contact-item-icon">📧</span>
+          <div>
+            <h4>Email</h4>
+            <p>contact@astrovision.fr<br/>Réponse sous 24h</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-icon">📞</span>
+          <div>
+            <h4>Téléphone</h4>
+            <p>+33 1 23 45 67 89<br/>Lun–Ven 9h–18h</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-icon">💬</span>
+          <div>
+            <h4>Chat en direct</h4>
+            <p>Disponible sur le site<br/>Lun–Sam 8h–20h</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-icon">📦</span>
+          <div>
+            <h4>Suivi de commande</h4>
+            <p>Utilisez le numéro de suivi<br/>reçu par email</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fade-in">
+      <div id="form-success" class="form-success">
+        ✓ Votre message a bien été envoyé. Nous vous répondrons sous 24h.
+      </div>
+
+      <div class="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Prénom</label>
+            <input type="text" placeholder="Jean" />
+          </div>
+          <div class="form-group">
+            <label>Nom</label>
+            <input type="text" placeholder="Dupont" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="jean.dupont@email.com" />
+        </div>
+        <div class="form-group">
+          <label>Sujet</label>
+          <select>
+            <option value="">Choisissez un sujet</option>
+            <option>Commande & livraison</option>
+            <option>Question produit</option>
+            <option>Support technique</option>
+            <option>Retour & remboursement</option>
+            <option>Partenariat</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Décrivez votre question ou demande..."></textarea>
+        </div>
+        <button class="btn-primary" id="submit-btn" onclick="handleSubmit()" style="cursor:pointer; border:none; font-size:0.9rem;">
+          Envoyer le message
+        </button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Astro<span>Vision</span></a>
+      <p>Le télescope intelligent nouvelle génération.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link">in</a>
+        <a href="#" class="social-link">tw</a>
+        <a href="#" class="social-link">ig</a>
+        <a href="#" class="social-link">yt</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="boutique.html">Boutique</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Livraison</a></li>
+        <li><a href="#">Retours</a></li>
+        <li><a href="#">Garantie</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Légal</h4>
+      <ul>
+        <li><a href="#">Mentions légales</a></li>
+        <li><a href="#">CGV</a></li>
+        <li><a href="#">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 AstroVision. Tous droits réservés.</p>
+    <div class="footer-payments">
+      <span class="payment-badge">Visa</span>
+      <span class="payment-badge">PayPal</span>
+      <span class="payment-badge">Stripe</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  function handleSubmit() {
+    const btn = document.getElementById('submit-btn');
+    btn.textContent = 'Envoi en cours...';
+    btn.style.opacity = '0.7';
+    setTimeout(() => {
+      document.querySelector('.contact-form').style.display = 'none';
+      document.getElementById('form-success').style.display = 'block';
+    }, 1500);
+  }
+</script>
+</body>
+</html>

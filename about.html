@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>À propos | AstroVision</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .about-page { padding: 120px 5% 6rem; max-width: 1200px; margin: 0 auto; }
+    .about-hero { text-align: center; margin-bottom: 8rem; }
+    .about-hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem,6vw,5rem); font-weight: 300; line-height: 1.1; margin-bottom: 2rem; }
+    .about-hero p { color: var(--gray); font-size: 1.1rem; line-height: 1.9; max-width: 650px; margin: 0 auto; }
+    .mission { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; margin-bottom: 8rem; }
+    .mission-text h2 { font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; font-weight: 300; margin-bottom: 1.5rem; }
+    .mission-text p { color: var(--gray); line-height: 1.9; margin-bottom: 1.5rem; }
+    .mission-visual { display: flex; align-items: center; justify-content: center; }
+    .mission-orb { width: 350px; height: 350px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, rgba(106,90,205,0.3) 0%, rgba(27,42,73,0.5) 40%, rgba(11,11,15,0.9) 100%); border: 1px solid rgba(106,90,205,0.2); display: flex; align-items: center; justify-content: center; font-size: 6rem; }
+    .values-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.05); margin-top: 3rem; }
+    .stats-bar { display: grid; grid-template-columns: repeat(4,1fr); gap: 1px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.05); margin-bottom: 8rem; }
+    .stat-item { background: var(--black); padding: 3rem 2rem; text-align: center; }
+    .stat-number { font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 700; color: var(--violet-light); display: block; }
+    .stat-label { font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gray); }
+    @media (max-width: 900px) { .mission { grid-template-columns: 1fr; gap: 3rem; } .stats-bar { grid-template-columns: repeat(2,1fr); } .values-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">Astro<span>Vision</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="boutique.html">Boutique</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="about.html">À propos</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="boutique.html" class="nav-cta">Commander</a></li>
+    <li><span class="nav-cart">🛒<span class="cart-count">0</span></span></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<main class="about-page">
+  <div class="about-hero fade-in">
+    <span class="section-label">Notre histoire</span>
+    <h1>Rendre les étoiles<br/><em>accessibles à tous</em></h1>
+    <p>
+      AstroVision est née d'une passion commune pour l'astronomie et d'une conviction :
+      chacun devrait pouvoir observer l'univers sans barrière technique. Notre mission est
+      de démocratiser l'exploration spatiale depuis chez vous.
+    </p>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-bar fade-in">
+    <div class="stat-item">
+      <span class="stat-number">2 500+</span>
+      <span class="stat-label">Clients satisfaits</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">4.9/5</span>
+      <span class="stat-label">Note moyenne</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">30</span>
+      <span class="stat-label">Pays livrés</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">2 ans</span>
+      <span class="stat-label">Garantie offerte</span>
+    </div>
+  </div>
+
+  <!-- MISSION -->
+  <div class="mission fade-in">
+    <div class="mission-text">
+      <span class="section-label">Notre mission</span>
+      <h2>L'astronomie pour tous, partout</h2>
+      <p>
+        Pendant des siècles, l'observation astronomique a nécessité des équipements complexes
+        et des années de formation. AstroVision change cela. En combinant intelligence artificielle,
+        optique de précision et design intuitif, nous rendons l'univers accessible.
+      </p>
+      <p>
+        Le Vespera II est le fruit de cette vision : un télescope qui pense pour vous, localise
+        automatiquement les astres et capture des images que vos yeux seuls ne pourraient pas voir.
+      </p>
+    </div>
+    <div class="mission-visual">
+      <img src="https://vaonis.com/cdn/shop/files/Vespera_II_-_Experiences_highlight.jpg?format=webp&v=1726062674&width=800" alt="Vespera II" style="width:100%;max-width:420px;border-radius:8px;box-shadow:0 0 60px rgba(106,90,205,0.25);" />
+    </div>
+  </div>
+
+  <!-- VALUES -->
+  <div class="fade-in">
+    <span class="section-label">Nos valeurs</span>
+    <h2 class="section-title">Ce en quoi nous croyons</h2>
+    <div class="values-grid">
+      <div class="feature-card">
+        <span class="feature-icon">🎯</span>
+        <h3>Accessibilité</h3>
+        <p>L'astronomie ne doit pas être réservée aux experts. Chaque personne mérite de contempler les merveilles de l'univers.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">⚙️</span>
+        <h3>Innovation</h3>
+        <p>Nous investissons constamment dans la recherche pour intégrer les meilleures technologies dans nos produits.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🌍</span>
+        <h3>Communauté</h3>
+        <p>Nous construisons une communauté mondiale d'astronomes amateurs qui partagent leur passion et leurs découvertes.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section class="cta-section" style="padding: 6rem 5%;">
+  <div class="cta-bg"></div>
+  <h2>Rejoignez l'aventure</h2>
+  <p style="position:relative;">Commencez votre exploration de l'univers dès ce soir.</p>
+  <a href="boutique.html" class="btn-primary" style="position:relative;">Découvrir le Vespera II</a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Astro<span>Vision</span></a>
+      <p>Le télescope intelligent nouvelle génération.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link">in</a>
+        <a href="#" class="social-link">tw</a>
+        <a href="#" class="social-link">ig</a>
+        <a href="#" class="social-link">yt</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="boutique.html">Boutique</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Livraison</a></li>
+        <li><a href="#">Retours</a></li>
+        <li><a href="#">Garantie</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Légal</h4>
+      <ul>
+        <li><a href="#">Mentions légales</a></li>
+        <li><a href="#">CGV</a></li>
+        <li><a href="#">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 AstroVision. Tous droits réservés.</p>
+    <div class="footer-payments">
+      <span class="payment-badge">Visa</span>
+      <span class="payment-badge">PayPal</span>
+      <span class="payment-badge">Stripe</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

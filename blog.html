@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Astronomie | AstroVision</title>
+  <meta name="description" content="Guides, conseils et articles sur l'astronomie, l'astrophotographie et les télescopes intelligents." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .blog-page { padding: 120px 5% 6rem; }
+    .blog-page-header { text-align: center; margin-bottom: 5rem; }
+    .blog-page-header h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem,5vw,4rem); font-weight: 300; margin-bottom: 1rem; }
+    .blog-page-header p { color: var(--gray); max-width: 500px; margin: 0 auto; line-height: 1.8; }
+
+    .blog-featured {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 1px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.05);
+      margin-bottom: 1px;
+    }
+    .blog-featured-main {
+      background: var(--black);
+      padding: 4rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .blog-featured-main:hover { background: rgba(27,42,73,0.3); }
+    .blog-featured-side { display: flex; flex-direction: column; }
+    .blog-side-item {
+      background: var(--black);
+      padding: 2.5rem;
+      flex: 1;
+      cursor: pointer;
+      transition: background 0.3s;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .blog-side-item:hover { background: rgba(27,42,73,0.3); }
+    .blog-featured-main h2 { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 400; line-height: 1.2; margin-bottom: 1rem; }
+    .blog-featured-main p { color: var(--gray); line-height: 1.8; font-size: 0.95rem; }
+    .blog-side-item h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; margin-bottom: 0.8rem; line-height: 1.3; }
+    .blog-side-item p { color: var(--gray); font-size: 0.85rem; line-height: 1.7; }
+
+    .all-articles { margin-top: 1px; }
+    .articles-label { font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--violet); margin: 3rem 0 1.5rem; display: block; }
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 1px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    @media (max-width: 900px) {
+      .blog-featured { grid-template-columns: 1fr; }
+      .articles-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">Astro<span>Vision</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="boutique.html">Boutique</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="about.html">À propos</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="boutique.html" class="nav-cta">Commander</a></li>
+    <li><span class="nav-cart">🛒<span class="cart-count">0</span></span></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<main class="blog-page">
+  <div class="blog-page-header fade-in">
+    <span class="section-label">Guides & Conseils</span>
+    <h1>Le Blog<br/><em>AstroVision</em></h1>
+    <p>Tout ce que vous devez savoir sur l'astronomie, l'astrophotographie et les télescopes intelligents.</p>
+  </div>
+
+  <!-- FEATURED -->
+  <div class="blog-featured fade-in">
+    <div class="blog-featured-main">
+      <span class="blog-category">Guide débutant · Article vedette</span>
+      <h2>Comment observer les galaxies avec un télescope intelligent</h2>
+      <p>
+        Découvrez les meilleures techniques pour observer les galaxies lointaines depuis votre jardin
+        en quelques étapes simples. Avec le Vespera II, même les débutants capturent des images
+        époustouflantes dès la première nuit.
+      </p>
+      <div class="blog-meta" style="margin-top:2rem; padding-top:1.5rem; border-top: 1px solid rgba(255,255,255,0.05);">
+        15 Novembre 2024 · 8 min de lecture
+      </div>
+    </div>
+    <div class="blog-featured-side">
+      <div class="blog-side-item">
+        <span class="blog-category">Sélection</span>
+        <h3>Top 10 des objets célestes à observer absolument</h3>
+        <p>De la nébuleuse d'Orion aux Pléiades, les cibles incontournables.</p>
+        <div class="blog-meta" style="margin-top:1rem;">8 Nov 2024 · 6 min</div>
+      </div>
+      <div class="blog-side-item">
+        <span class="blog-category">Astrophotographie</span>
+        <h3>Comment faire de l'astrophotographie facilement</h3>
+        <p>Le guide complet pour capturer des images époustouflantes du ciel nocturne.</p>
+        <div class="blog-meta" style="margin-top:1rem;">1 Nov 2024 · 10 min</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ALL ARTICLES -->
+  <div class="all-articles fade-in">
+    <span class="articles-label">Tous les articles</span>
+    <div class="articles-grid">
+      <div class="blog-card">
+        <span class="blog-category">Guide complet</span>
+        <h3>Guide complet pour débuter en astronomie</h3>
+        <p>Tout ce qu'il faut savoir pour commencer l'astronomie amateur : matériel, sites d'observation, applications indispensables.</p>
+        <div class="blog-meta">25 Oct 2024 · 12 min de lecture</div>
+      </div>
+      <div class="blog-card">
+        <span class="blog-category">Technique</span>
+        <h3>Le stacking d'images : comment ça fonctionne ?</h3>
+        <p>Comprendre la technologie de cumulation d'expositions qui permet au Vespera II de révéler les détails des nébuleuses.</p>
+        <div class="blog-meta">18 Oct 2024 · 7 min de lecture</div>
+      </div>
+      <div class="blog-card">
+        <span class="blog-category">Comparatif</span>
+        <h3>Télescope intelligent vs télescope traditionnel</h3>
+        <p>Quelles sont les vraies différences entre un télescope classique et un télescope connecté comme le Vespera II ?</p>
+        <div class="blog-meta">10 Oct 2024 · 9 min de lecture</div>
+      </div>
+      <div class="blog-card">
+        <span class="blog-category">Actualité</span>
+        <h3>Les événements astronomiques à ne pas manquer</h3>
+        <p>Éclipses, pluies de météores, conjonctions planétaires : le calendrier 2025 des phénomènes célestes remarquables.</p>
+        <div class="blog-meta">5 Oct 2024 · 5 min de lecture</div>
+      </div>
+      <div class="blog-card">
+        <span class="blog-category">Conseils</span>
+        <h3>Observer en ville : surmonter la pollution lumineuse</h3>
+        <p>Techniques et astuces pour profiter du ciel même depuis votre balcon en plein centre-ville.</p>
+        <div class="blog-meta">28 Sep 2024 · 6 min de lecture</div>
+      </div>
+      <div class="blog-card">
+        <span class="blog-category">Inspiration</span>
+        <h3>Les plus belles photos prises par notre communauté</h3>
+        <p>Sélection des images astronomiques les plus spectaculaires réalisées par des utilisateurs du Vespera II en 2024.</p>
+        <div class="blog-meta">20 Sep 2024 · 4 min de lecture</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section class="cta-section" style="padding: 6rem 5%;">
+  <div class="cta-bg"></div>
+  <h2>Commencez votre voyage stellaire</h2>
+  <p style="position:relative;">Le Vespera II vous attend pour explorer l'univers cette nuit.</p>
+  <a href="boutique.html" class="btn-primary" style="position:relative;">Commander le Vespera II</a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Astro<span>Vision</span></a>
+      <p>Le télescope intelligent nouvelle génération.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link">in</a>
+        <a href="#" class="social-link">tw</a>
+        <a href="#" class="social-link">ig</a>
+        <a href="#" class="social-link">yt</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="boutique.html">Boutique</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Livraison</a></li>
+        <li><a href="#">Retours</a></li>
+        <li><a href="#">Garantie</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Légal</h4>
+      <ul>
+        <li><a href="#">Mentions légales</a></li>
+        <li><a href="#">CGV</a></li>
+        <li><a href="#">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 AstroVision. Tous droits réservés.</p>
+    <div class="footer-payments">
+      <span class="payment-badge">Visa</span>
+      <span class="payment-badge">PayPal</span>
+      <span class="payment-badge">Stripe</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

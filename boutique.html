@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Télescope Dobson Sky-Watcher 203/1200 – AstroVision | Livraison offerte</title>
+  <meta name="description" content="Achetez le télescope Dobson Sky-Watcher 203/1200. Meilleur rapport qualité/prix, observation lune planètes ciel profond. Garantie 2 ans, livraison offerte." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/cro.css" />
+  <style>
+    .product-page { padding: 130px 5% 8rem; }
+    .product-page-grid { display:grid; grid-template-columns:1fr 1fr; gap:5rem; max-width:1200px; margin:0 auto; }
+    .product-images { position:sticky; top:110px; }
+    .main-image { aspect-ratio:1; overflow:hidden; border:1px solid rgba(106,90,205,0.2); margin-bottom:1rem; position:relative; background:#0d0d18; display:flex; align-items:center; justify-content:center; }
+    .main-image img { width:100%; height:100%; object-fit:contain; transition:transform 0.5s ease; padding:1rem; }
+    .main-image:hover img { transform:scale(1.04); }
+    .thumb-row { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+    .thumb { aspect-ratio:1; border:1px solid rgba(255,255,255,0.05); overflow:hidden; cursor:pointer; transition:border-color 0.3s; background:#0d0d18; display:flex; align-items:center; justify-content:center; }
+    .thumb:hover, .thumb.active { border-color:var(--violet); }
+    .thumb img { width:100%; height:100%; object-fit:contain; padding:4px; }
+    .product-detail h1 { font-family:'Cormorant Garamond',serif; font-size:clamp(1.8rem,3vw,2.8rem); font-weight:300; line-height:1.1; margin-bottom:0.3rem; }
+    .product-model-line { display:block; margin-bottom:1rem; }
+    .rating { display:flex; align-items:center; gap:0.5rem; margin-bottom:0.5rem; cursor:pointer; }
+    .rating-stars { color:#FFD700; }
+    .rating-count { font-size:0.82rem; color:var(--gray); text-decoration:underline; }
+    .divider { border:none; border-top:1px solid rgba(255,255,255,0.07); margin:1.2rem 0; }
+    .installments { display:flex; gap:0.8rem; margin-top:0.8rem; flex-wrap:wrap; }
+    .installment-option { border:1px solid rgba(255,255,255,0.1); padding:0.5rem 0.8rem; font-size:0.78rem; color:var(--gray); transition:all 0.3s; cursor:pointer; }
+    .installment-option:hover { border-color:var(--violet); color:#fff; }
+    .installment-option.selected { border-color:var(--violet); color:var(--violet-light); background:rgba(106,90,205,0.08); }
+    .upsell { margin:1.2rem 0; }
+    .upsell h4 { font-size:0.78rem; letter-spacing:0.18em; text-transform:uppercase; margin-bottom:0.8rem; color:var(--gray); }
+    .upsell-items { display:flex; flex-direction:column; gap:0.4rem; }
+    .upsell-item { display:flex; align-items:center; gap:1rem; padding:0.7rem; border:1px solid rgba(255,255,255,0.05); cursor:pointer; transition:all 0.3s; }
+    .upsell-item:hover { border-color:rgba(106,90,205,0.3); background:rgba(106,90,205,0.05); }
+    .upsell-item input { accent-color:var(--violet); width:16px; height:16px; }
+    .upsell-item span { flex:1; font-size:0.88rem; }
+    .upsell-item em { color:var(--violet-light); font-style:normal; font-size:0.82rem; }
+    .main-cta { width:100%; padding:1.1rem; background:var(--violet); color:#fff; border:none; cursor:pointer; font-family:'Rajdhani',sans-serif; font-size:1rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; transition:all 0.3s; position:relative; overflow:hidden; margin-bottom:0.8rem; }
+    .main-cta::before { content:''; position:absolute; top:0;left:-100%;width:100%;height:100%;background:rgba(255,255,255,0.15);transition:left 0.3s; }
+    .main-cta:hover::before { left:0; }
+    .main-cta:hover { transform:translateY(-2px); box-shadow:0 12px 40px rgba(106,90,205,0.5); }
+    .secondary-cta { width:100%; padding:1rem; background:transparent; color:#fff; border:1px solid rgba(255,255,255,0.15); cursor:pointer; font-family:'Rajdhani',sans-serif; font-size:0.9rem; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; transition:all 0.3s; }
+    .secondary-cta:hover { border-color:#fff; }
+    .specs-section { padding:5rem 5%; max-width:1200px; margin:0 auto; }
+    .specs-grid { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.05); margin-top:2.5rem; }
+    .spec-item { background:var(--black); padding:1.3rem 2rem; display:flex; justify-content:space-between; align-items:center; }
+    .spec-label { font-size:0.83rem; color:var(--gray); }
+    .spec-value { font-size:0.88rem; font-weight:600; }
+    .reviews-detail { padding:5rem 5%; max-width:1200px; margin:0 auto; }
+    .reviews-summary { display:grid; grid-template-columns:200px 1fr; gap:4rem; align-items:center; margin-bottom:3rem; }
+    .reviews-score { text-align:center; }
+    .reviews-score .big-score { font-family:'Cormorant Garamond',serif; font-size:5rem; font-weight:700; line-height:1; color:#FFD700; }
+    .reviews-score .stars-big { font-size:1.2rem; color:#FFD700; margin:0.3rem 0; }
+    .reviews-score p { font-size:0.8rem; color:var(--gray); }
+    .reviews-grid-detail { display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.05); }
+    .included-box { background:rgba(27,42,73,0.2); border:1px solid rgba(106,90,205,0.15); padding:1.5rem; margin:1.2rem 0; }
+    .included-box h4 { font-size:0.78rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--violet-light); margin-bottom:1rem; }
+    .included-items { display:grid; grid-template-columns:1fr 1fr; gap:0.5rem; }
+    .included-item { display:flex; align-items:center; gap:0.5rem; font-size:0.82rem; color:var(--gray-light); }
+    .included-item::before { content:'✦'; color:var(--violet); font-size:0.6rem; }
+    @media(max-width:900px){.product-page-grid{grid-template-columns:1fr;gap:3rem}.product-images{position:static}.specs-grid{grid-template-columns:1fr}.reviews-summary{grid-template-columns:1fr;gap:2rem}.reviews-grid-detail{grid-template-columns:1fr}.included-items{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  🚀 &nbsp;<strong>Livraison OFFERTE</strong> en France — Paiement en 4× sans frais — Garantie 2 ans incluse
+</div>
+
+<!-- SOCIAL PROOF TOAST -->
+<div id="sp-toast" class="sp-toast">
+  <div class="sp-avatar"></div>
+  <div class="sp-text">
+    <strong class="sp-name"></strong>
+    <span class="sp-time"></span>
+  </div>
+</div>
+
+<!-- STICKY BUY BAR -->
+<div id="sticky-buy-bar" class="sticky-buy-bar">
+  <div class="sticky-product-info">
+    <strong>Dobson Sky-Watcher 203/1200</strong>
+    <span>Télescope Newton · Stock limité</span>
+  </div>
+  <div class="sticky-price">549 €</div>
+  <button class="sticky-btn add-to-cart">🛒 Ajouter au panier</button>
+</div>
+
+<!-- EXIT INTENT POPUP -->
+<div id="exit-popup" class="exit-popup-overlay">
+  <div class="exit-popup">
+    <button class="exit-popup-close">✕</button>
+    <div style="font-size:2.5rem;margin-bottom:0.5rem;">🔭</div>
+    <h3>Avant de partir…</h3>
+    <p>Profitez de <strong style="color:#fff;">30 € de réduction</strong> sur le Dobson 203/1200 avec le code ci-dessous. Valable 24h uniquement.</p>
+    <div class="coupon-code">DOBSON30</div>
+    <a href="#" class="btn-primary" style="display:inline-block;text-decoration:none;font-size:0.85rem;" onclick="document.getElementById('exit-popup').classList.remove('show')">
+      Je veux ma réduction →
+    </a>
+    <small>Offre limitée · Non cumulable · Expire dans 24h</small>
+  </div>
+</div>
+
+<!-- CART NOTIFICATION -->
+<div id="cart-notification" class="cart-notification">✓ &nbsp; Dobson 203/1200 ajouté au panier !</div>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="logo">Astro<span>Vision</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="boutique.html">Boutique</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="about.html">À propos</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="boutique.html" class="nav-cta">Commander</a></li>
+    <li><span class="nav-cart">🛒<span class="cart-count">0</span></span></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<main class="product-page">
+  <!-- BREADCRUMB -->
+  <div style="max-width:1200px;margin:0 auto 2rem;font-size:0.78rem;color:var(--gray);letter-spacing:0.08em;">
+    <a href="index.html" style="color:var(--gray);text-decoration:none;">Accueil</a> &nbsp;›&nbsp;
+    <a href="boutique.html" style="color:var(--gray);text-decoration:none;">Boutique</a> &nbsp;›&nbsp;
+    <span style="color:#fff;">Dobson Sky-Watcher 203/1200</span>
+  </div>
+
+  <div class="product-page-grid">
+
+    <!-- IMAGES -->
+    <div class="product-images">
+      <div class="main-image">
+        <img id="main-img" src="https://www.astroshop.eu/Produktbilder/zoom/4440_1/Skywatcher-Dobson-telescope-N-200-1200-Skyliner-Classic-DOB.jpg" alt="Télescope Dobson Sky-Watcher 203/1200" />
+      </div>
+      <div class="thumb-row">
+        <div class="thumb active" onclick="switchImg(0)"><img src="https://www.astroshop.eu/Produktbilder/zoom/4440_1/Skywatcher-Dobson-telescope-N-200-1200-Skyliner-Classic-DOB.jpg" alt="Vue 1"/></div>
+        <div class="thumb" onclick="switchImg(1)"><img src="https://www.astroshop.eu/Produktbilder/zoom/5025_4/Skywatcher-Dobson-telescope-N-200-1200-Skyliner-Classic-DOB.jpg" alt="Vue 2"/></div>
+        <div class="thumb" onclick="switchImg(2)"><img src="https://www.astroshop.eu/Produktbilder/zoom/groessenvergleich-teleskop-komplett/Skywatcher-Dobson-telescope-N-200-1200-Skyliner-Classic-DOB.jpg" alt="Taille comparée"/></div>
+        <div class="thumb" onclick="switchImg(3)" style="background:radial-gradient(circle,rgba(27,42,73,0.6),#0B0B0F);font-size:2.5rem;align-items:center;justify-content:center;display:flex;">🌌</div>
+      </div>
+      <!-- REASSURANCE -->
+      <div style="margin-top:1.5rem;display:flex;flex-direction:column;gap:0.6rem;">
+        <div style="display:flex;align-items:center;gap:0.7rem;font-size:0.8rem;color:var(--gray);">
+          <span>🔒</span><span>Paiement 100% sécurisé — SSL certifié</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:0.7rem;font-size:0.8rem;color:var(--gray);">
+          <span>🚚</span><span>Expédié sous 24h — Suivi DHL/Colissimo inclus</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:0.7rem;font-size:0.8rem;color:var(--gray);">
+          <span>🏆</span><span>Meilleur rapport qualité/prix — recommandé par +2000 astronomes</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT DETAIL -->
+    <div class="product-detail">
+
+      <!-- STOCK -->
+      <div class="stock-badge">
+        <div class="stock-dot"></div>
+        Plus que <span class="stock-count">7</span> en stock — commandez vite
+      </div>
+
+      <!-- VISITORS -->
+      <div class="buyers-counter">
+        <div class="buyers-counter-dot"></div>
+        <span><strong class="live-visitors">22</strong> personnes regardent ce produit en ce moment</span>
+      </div>
+
+      <div class="product-badge">✦ Best-seller · Référence astronomie amateur</div>
+      <h1>Télescope Dobson<br/>Sky-Watcher 203/1200</h1>
+      <span class="product-model-line section-label">Skyliner Classic — Newton Parabolique 8" — Meilleur rapport qualité/prix</span>
+
+      <!-- RATING -->
+      <div class="rating">
+        <span class="rating-stars">⭐⭐⭐⭐⭐</span>
+        <span class="rating-count">4.8/5 · 487 avis vérifiés ↓</span>
+      </div>
+      <div class="rating-breakdown">
+        <div class="rating-row"><span class="rating-row-stars">5★</span><div class="rating-row-track"><div class="rating-row-fill" style="width:82%"></div></div><span class="rating-row-count">399</span></div>
+        <div class="rating-row"><span class="rating-row-stars">4★</span><div class="rating-row-track"><div class="rating-row-fill" style="width:13%"></div></div><span class="rating-row-count">63</span></div>
+        <div class="rating-row"><span class="rating-row-stars">3★</span><div class="rating-row-track"><div class="rating-row-fill" style="width:3%"></div></div><span class="rating-row-count">15</span></div>
+        <div class="rating-row"><span class="rating-row-stars">2★</span><div class="rating-row-track"><div class="rating-row-fill" style="width:1%"></div></div><span class="rating-row-count">6</span></div>
+        <div class="rating-row"><span class="rating-row-stars">1★</span><div class="rating-row-track"><div class="rating-row-fill" style="width:0.5%"></div></div><span class="rating-row-count">4</span></div>
+      </div>
+
+      <hr class="divider" />
+
+      <!-- SHORT DESC -->
+      <p style="color:var(--gray);line-height:1.8;font-size:0.93rem;margin-bottom:1rem;">
+        Le télescope Dobson Sky-Watcher 203/1200 est <strong style="color:#fff;">l'instrument le plus populaire</strong> chez les astronomes amateurs. Avec son miroir parabolique de <strong style="color:#fff;">203 mm</strong> en verre BK7 et sa focale de <strong style="color:#fff;">1200 mm</strong>, il offre des visions époustouflantes de la Lune, des planètes et du ciel profond — sans aucune électronique, plug & play total.
+      </p>
+
+      <!-- PRICE -->
+      <div class="price-block">
+        <div class="price-anchor" style="margin-bottom:0.3rem;">
+          <div class="price-main">549 €</div>
+          <div class="price-original">649 €</div>
+          <div class="price-discount-badge">-15%</div>
+        </div>
+        <div class="saving-line">✓ Vous économisez <strong>100 € aujourd'hui</strong></div>
+        <div style="margin-top:0.3rem;font-size:0.82rem;color:var(--gray);">TVA incluse · Livraison offerte</div>
+        <div class="installments">
+          <div class="installment-option">1× · 549€</div>
+          <div class="installment-option selected">4× · 137€ <small>(Klarna)</small></div>
+          <div class="installment-option">PayPal 3× · 183€</div>
+        </div>
+      </div>
+
+      <!-- PROGRESS BAR -->
+      <div class="progress-bar-wrapper">
+        <div class="progress-bar-text"><strong>✓ Livraison offerte débloquée !</strong></div>
+        <div class="progress-bar-track"><div class="progress-bar-fill"></div></div>
+      </div>
+
+      <!-- COUNTDOWN -->
+      <div class="countdown-wrapper">
+        <span class="countdown-label">⏱ Offre expire dans</span>
+        <div class="countdown-timer">
+          <div class="cd-block"><span class="cd-num cd-h">23</span><span class="cd-unit">h</span></div>
+          <span class="cd-sep">:</span>
+          <div class="cd-block"><span class="cd-num cd-m">59</span><span class="cd-unit">min</span></div>
+          <span class="cd-sep">:</span>
+          <div class="cd-block"><span class="cd-num cd-s">59</span><span class="cd-unit">sec</span></div>
+        </div>
+      </div>
+
+      <!-- HIGHLIGHTS -->
+      <ul class="product-highlights" style="margin-bottom:1rem;">
+        <li>Miroir parabolique 203 mm — collecte 816× de lumière</li>
+        <li>Focale 1200 mm — idéal Lune, planètes et ciel profond</li>
+        <li>Montage en 5 minutes — aucun réglage complexe</li>
+        <li>Monture Dobson bois — stabilité et fluidité de pointage</li>
+        <li>Chercheur 9×50 et 2 oculaires inclus (20mm + 12,5mm)</li>
+        <li>Grossissement jusqu'à 240× — magnitude limite 13,6</li>
+      </ul>
+
+      <!-- CONTENU BOÎTE -->
+      <div class="included-box">
+        <h4>Contenu de la boîte</h4>
+        <div class="included-items">
+          <div class="included-item">Tube Newton 203mm f/6</div>
+          <div class="included-item">Monture Dobson en bois</div>
+          <div class="included-item">Chercheur 9×50 réticulé</div>
+          <div class="included-item">Oculaire Super 20mm WA 70°</div>
+          <div class="included-item">Oculaire Super 12,5mm WA 70°</div>
+          <div class="included-item">Porte-oculaire Crayford 2"</div>
+        </div>
+      </div>
+
+      <!-- UPSELL -->
+      <div class="upsell">
+        <h4>Accessoires recommandés</h4>
+        <div class="upsell-items">
+          <label class="upsell-item">
+            <input type="checkbox" />
+            <span>🎯 Oculaire Plössl 9mm <small style="color:var(--gray);">· Très recommandé</small></span>
+            <em>+39 €</em>
+          </label>
+          <label class="upsell-item">
+            <input type="checkbox" />
+            <span>🔮 Collimateur laser</span>
+            <em>+29 €</em>
+          </label>
+          <label class="upsell-item">
+            <input type="checkbox" />
+            <span>🌙 Filtre lunaire polarisant</span>
+            <em>+19 €</em>
+          </label>
+          <label class="upsell-item">
+            <input type="checkbox" />
+            <span>⭐ Filtre nébuleux UHC</span>
+            <em>+59 €</em>
+          </label>
+        </div>
+      </div>
+
+      <!-- CTA BUTTONS -->
+      <div class="product-actions">
+        <button class="main-cta add-to-cart">🛒 &nbsp; Ajouter au panier — 549 €</button>
+        <button class="secondary-cta">⚡ Acheter maintenant (PayPal)</button>
+      </div>
+
+      <!-- TRUST STRIP -->
+      <div class="trust-strip">
+        <div class="trust-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6DB87F" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Livraison offerte</strong> en 3–7 jours · DHL / Colissimo</span></div>
+        <div class="trust-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6DB87F" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Garantie 2 ans</strong> pièces et main d'œuvre</span></div>
+        <div class="trust-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6DB87F" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Retour 30 jours</strong> — satisfait ou remboursé</span></div>
+        <div class="trust-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6DB87F" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Paiement sécurisé</strong> — Stripe, PayPal, Klarna</span></div>
+      </div>
+
+      <!-- PAYMENT ICONS -->
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;margin-top:0.5rem;">
+        <span class="payment-badge" style="font-size:0.7rem;">Visa</span>
+        <span class="payment-badge" style="font-size:0.7rem;">Mastercard</span>
+        <span class="payment-badge" style="font-size:0.7rem;">PayPal</span>
+        <span class="payment-badge" style="font-size:0.7rem;">Stripe</span>
+        <span class="payment-badge" style="font-size:0.7rem;">Klarna</span>
+        <span class="payment-badge" style="font-size:0.7rem;">Apple Pay</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SPECS -->
+  <div class="specs-section fade-in">
+    <span class="section-label">Fiche technique</span>
+    <h2 class="section-title">Caractéristiques complètes</h2>
+    <div class="specs-grid">
+      <div class="spec-item"><span class="spec-label">Formule optique</span><span class="spec-value">Newton parabolique</span></div>
+      <div class="spec-item"><span class="spec-label">Diamètre</span><span class="spec-value">203 mm (8")</span></div>
+      <div class="spec-item"><span class="spec-label">Longueur focale</span><span class="spec-value">1200 mm</span></div>
+      <div class="spec-item"><span class="spec-label">Rapport F/D</span><span class="spec-value">F/6</span></div>
+      <div class="spec-item"><span class="spec-label">Pouvoir séparateur</span><span class="spec-value">0,57" (seconde d'arc)</span></div>
+      <div class="spec-item"><span class="spec-label">Magnitude limite</span><span class="spec-value">13,6</span></div>
+      <div class="spec-item"><span class="spec-label">Grossissement max.</span><span class="spec-value">×240</span></div>
+      <div class="spec-item"><span class="spec-label">Pouvoir collecteur</span><span class="spec-value">816×</span></div>
+      <div class="spec-item"><span class="spec-label">Porte-oculaire</span><span class="spec-value">Crayford 2" + 1,25"</span></div>
+      <div class="spec-item"><span class="spec-label">Chercheur</span><span class="spec-value">Droit réticulé 9×50</span></div>
+      <div class="spec-item"><span class="spec-label">Monture</span><span class="spec-value">Azimutale Dobson bois</span></div>
+      <div class="spec-item"><span class="spec-label">Marque</span><span class="spec-value">Sky-Watcher (Synta)</span></div>
+    </div>
+  </div>
+
+  <!-- REVIEWS -->
+  <div class="reviews-detail fade-in">
+    <span class="section-label">Avis clients vérifiés</span>
+    <h2 class="section-title">Ce que disent nos clients</h2>
+    <div class="reviews-summary">
+      <div class="reviews-score">
+        <div class="big-score">4.8</div>
+        <div class="stars-big">⭐⭐⭐⭐⭐</div>
+        <p>487 avis vérifiés</p>
+      </div>
+      <div>
+        <div class="rating-breakdown" style="max-width:400px;">
+          <div class="rating-row"><span class="rating-row-stars">5★</span><div class="rating-row-track"><div class="rating-row-fill" style="width:82%"></div></div><span class="rating-row-count">399</span></div>
+          <div class="rating-row"><span class="rating-row-stars">4★</span><div class="rating-row-track"><div class="rating-row-fill" style="width:13%"></div></div><span class="rating-row-count">63</span></div>
+          <div class="rating-row"><span class="rating-row-stars">3★</span><div class="rating-row-track"><div class="rating-row-fill" style="width:3%"></div></div><span class="rating-row-count">15</span></div>
+          <div class="rating-row"><span class="rating-row-stars">2★</span><div class="rating-row-track"><div class="rating-row-fill" style="width:1%"></div></div><span class="rating-row-count">6</span></div>
+          <div class="rating-row"><span class="rating-row-stars">1★</span><div class="rating-row-track"><div class="rating-row-fill" style="width:0.5%"></div></div><span class="rating-row-count">4</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-grid-detail">
+      <div class="review-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">"Montage facile, monture Dobson parfaite — on vise, on regarde ! J'ai vu Jupiter avec ses bandes et les anneaux de Saturne dès la première nuit. Incroyable pour le prix."</p>
+        <div class="review-author">
+          <div class="author-avatar">👨‍🚀</div>
+          <div><div class="author-name">Thomas D.</div><div class="author-location">Lyon · Achat vérifié ✓</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">"Puissant télescope par rapport au prix. Les oculaires sont de bonne facture, facile à transporter grâce au démontage ultra simple. J'ai observé des galaxies visibles à l'œil nu."</p>
+        <div class="review-author">
+          <div class="author-avatar">👩‍🔬</div>
+          <div><div class="author-name">Marie L.</div><div class="author-location">Toulouse · Achat vérifié ✓</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">"Ce télescope est parfait pour un grossissement jusqu'à 240×. La monture Dobson évite la mise en station — utilisable immédiatement. Je le recommande vivement."</p>
+        <div class="review-author">
+          <div class="author-avatar">🧑‍💻</div>
+          <div><div class="author-name">Pierre M.</div><div class="author-location">Paris · Achat vérifié ✓</div></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">"Acheté pour débuter en astronomie. L'image de la Lune dans cet instrument m'a coupé le souffle. Les cratères sont d'une netteté extraordinaire. Un investissement que je ne regrette pas."</p>
+        <div class="review-author">
+          <div class="author-avatar">👨‍🦳</div>
+          <div><div class="author-name">Jean-Paul R.</div><div class="author-location">Nantes · Achat vérifié ✓</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA FINAL -->
+  <section class="cta-section" style="padding:5rem 5%;position:relative;">
+    <div class="cta-bg"></div>
+    <h2 style="position:relative;">Commencez à observer ce soir</h2>
+    <p style="position:relative;color:var(--gray);max-width:480px;margin:0 auto 1rem;line-height:1.8;">
+      Livraison offerte, garantie 2 ans, retour 30 jours. Le meilleur télescope pour débuter en astronomie.
+    </p>
+    <div style="position:relative;display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem;">
+      <div class="price-anchor" style="justify-content:center;">
+        <span class="price-main" style="font-size:2.2rem;">549 €</span>
+        <span class="price-original" style="font-size:1.2rem;">649 €</span>
+        <span class="price-discount-badge">-15%</span>
+      </div>
+    </div>
+    <button class="main-cta add-to-cart" style="position:relative;max-width:420px;margin:0 auto;display:block;">
+      🛒 &nbsp; Ajouter au panier — Commander maintenant
+    </button>
+    <div style="position:relative;margin-top:1rem;display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;font-size:0.78rem;color:var(--gray);">
+      <span>🚚 Livraison offerte</span><span>🛡️ Garantie 2 ans</span><span>🔄 Retour 30 jours</span><span>🔒 Paiement sécurisé</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Astro<span>Vision</span></a>
+      <p>Spécialiste du télescope pour astronomes amateurs. Meilleure sélection, meilleur prix.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link">in</a><a href="#" class="social-link">tw</a><a href="#" class="social-link">ig</a><a href="#" class="social-link">yt</a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="boutique.html">Boutique</a></li><li><a href="blog.html">Blog</a></li><li><a href="about.html">À propos</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Support</h4><ul><li><a href="#">FAQ</a></li><li><a href="#">Livraison</a></li><li><a href="#">Retours</a></li><li><a href="#">Garantie</a></li></ul></div>
+    <div class="footer-col"><h4>Légal</h4><ul><li><a href="#">Mentions légales</a></li><li><a href="#">CGV</a></li><li><a href="#">Confidentialité</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 AstroVision. Tous droits réservés.</p>
+    <div class="footer-payments">
+      <span class="payment-badge">Visa</span><span class="payment-badge">Mastercard</span><span class="payment-badge">PayPal</span><span class="payment-badge">Stripe</span><span class="payment-badge">Klarna</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/cro.js"></script>
+<script>
+  const thumbImgs = [
+    'https://www.astroshop.eu/Produktbilder/zoom/4440_1/Skywatcher-Dobson-telescope-N-200-1200-Skyliner-Classic-DOB.jpg',
+    'https://www.astroshop.eu/Produktbilder/zoom/5025_4/Skywatcher-Dobson-telescope-N-200-1200-Skyliner-Classic-DOB.jpg',
+    'https://www.astroshop.eu/Produktbilder/zoom/groessenvergleich-teleskop-komplett/Skywatcher-Dobson-telescope-N-200-1200-Skyliner-Classic-DOB.jpg',
+    null
+  ];
+  function switchImg(i) {
+    const el = document.getElementById('main-img');
+    if(thumbImgs[i]) { el.src = thumbImgs[i]; el.style.display=''; el.parentElement.style.fontSize=''; }
+    else { el.style.display='none'; el.parentElement.style.fontSize='6rem'; el.parentElement.textContent='🌌'; }
+    document.querySelectorAll('.thumb').forEach((t,idx)=>t.classList.toggle('active',idx===i));
+  }
+  document.querySelectorAll('.installment-option').forEach(opt=>{
+    opt.addEventListener('click',()=>{
+      document.querySelectorAll('.installment-option').forEach(o=>o.classList.remove('selected'));
+      opt.classList.add('selected');
+    });
+  });
+</script>
+</body>
+</html>
